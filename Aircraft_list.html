@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aircraft Listings | AeroLux</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body class="azure-sky-bg platinum-grey-text">
+
+    <!-- Header & Navigation -->
+    <header class="silver-lining-bg sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold platinum-grey-text">
+                Aero<span class="sunlit-gold-text">Lux</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="listings.html" class="nav-link">Aircraft</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <a href="contact.html" class="hidden md:block px-6 py-2 rounded-md sunlit-gold-accent text-white hover:opacity-90 transition-opacity">
+                Inquire Now
+            </a>
+            <button id="mobile-menu-button" class="md:hidden p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 space-y-2">
+            <a href="index.html" class="block nav-link">Home</a>
+            <a href="listings.html" class="block nav-link">Aircraft</a>
+            <a href="about.html" class="block nav-link">About Us</a>
+            <a href="contact.html" class="block nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16">
+        <h1 class="text-4xl md:text-5xl font-bold text-center mb-12">Available Aircraft</h1>
+        
+        <div class="flex flex-col md:flex-row gap-8">
+            <!-- Filtering Sidebar -->
+            <aside class="w-full md:w-1/4 lg:w-1/5">
+                <div class="silver-lining-bg p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-4">Filter & Sort</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <label for="manufacturer" class="font-semibold block mb-2">Manufacturer</label>
+                            <select id="manufacturer" class="w-full p-2 rounded-md">
+                                <option>All</option>
+                                <option>Gulfstream</option>
+                                <option>Bombardier</option>
+                                <option>Cessna</option>
+                                <option>Dassault</option>
+                                <option>Embraer</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="price" class="font-semibold block mb-2">Price Range</label>
+                            <input type="range" id="price" class="w-full">
+                        </div>
+                        <div>
+                            <label for="year" class="font-semibold block mb-2">Year</label>
+                            <input type="text" placeholder="e.g. 2020" id="year" class="w-full p-2 rounded-md">
+                        </div>
+                         <div>
+                            <label for="time" class="font-semibold block mb-2">Total Time (Hours)</label>
+                            <input type="text" placeholder="e.g. 500" id="time" class="w-full p-2 rounded-md">
+                        </div>
+                        <div>
+                            <label for="location" class="font-semibold block mb-2">Location</label>
+                            <input type="text" placeholder="e.g. New York, USA" id="location" class="w-full p-2 rounded-md">
+                        </div>
+                        <button class="w-full p-3 rounded-md sunlit-gold-accent text-white font-semibold hover:opacity-90">Apply Filters</button>
+                    </div>
+                </div>
+            </aside>
+            
+            <!-- Aircraft Grid -->
+            <section class="w-full md:w-3/4 lg:w-4/5">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Jet Card 1 -->
+                    <div class="jet-card bg-white rounded-lg shadow-lg overflow-hidden text-left transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="overflow-hidden h-56">
+                             <img src="https://images.unsplash.com/photo-1530522046-525613872819?q=80&w=1974&auto=format&fit=crop" alt="Gulfstream G650" class="jet-card-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-1">Gulfstream G650</h3>
+                            <p class="text-lg font-semibold sunlit-gold-text mb-2">$64,500,000</p>
+                            <p class="text-sm mb-4">Year: 2022 | TTAF: 350</p>
+                            <a href="details.html" class="inline-block w-full text-center px-6 py-2 rounded-md sunlit-gold-accent text-white hover:opacity-90 transition-opacity">View Details</a>
+                        </div>
+                    </div>
+                    <!-- Jet Card 2 -->
+                    <div class="jet-card bg-white rounded-lg shadow-lg overflow-hidden text-left transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="overflow-hidden h-56">
+                             <img src="https://images.unsplash.com/photo-1620922250109-1a06a5b8a543?q=80&w=1964&auto=format&fit=crop" alt="Bombardier Global 7500" class="jet-card-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-1">Bombardier Global 7500</h3>
+                            <p class="text-lg font-semibold sunlit-gold-text mb-2">$73,000,000</p>
+                            <p class="text-sm mb-4">Year: 2023 | TTAF: 150</p>
+                            <a href="details.html" class="inline-block w-full text-center px-6 py-2 rounded-md sunlit-gold-accent text-white hover:opacity-90 transition-opacity">View Details</a>
+                        </div>
+                    </div>
+                    <!-- Jet Card 3 -->
+                    <div class="jet-card bg-white rounded-lg shadow-lg overflow-hidden text-left transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="overflow-hidden h-56">
+                             <img src="https://images.unsplash.com/photo-1618063878230-3778a493d843?q=80&w=2070&auto=format&fit=crop" alt="Cessna Citation Longitude" class="jet-card-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-1">Cessna Citation Longitude</h3>
+                            <p class="text-lg font-semibold sunlit-gold-text mb-2">$28,000,000</p>
+                            <p class="text-sm mb-4">Year: 2021 | TTAF: 600</p>
+                            <a href="details.html" class="inline-block w-full text-center px-6 py-2 rounded-md sunlit-gold-accent text-white hover:opacity-90 transition-opacity">View Details</a>
+                        </div>
+                    </div>
+                    <!-- Additional Cards -->
+                     <div class="jet-card bg-white rounded-lg shadow-lg overflow-hidden text-left transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="overflow-hidden h-56">
+                             <img src="https://images.unsplash.com/photo-1599920361246-89689a1ad39c?q=80&w=1931&auto=format&fit=crop" alt="Dassault Falcon 8X" class="jet-card-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-1">Dassault Falcon 8X</h3>
+                            <p class="text-lg font-semibold sunlit-gold-text mb-2">$58,000,000</p>
+                            <p class="text-sm mb-4">Year: 2019 | TTAF: 1200</p>
+                            <a href="details.html" class="inline-block w-full text-center px-6 py-2 rounded-md sunlit-gold-accent text-white hover:opacity-90 transition-opacity">View Details</a>
+                        </div>
+                    </div>
+                     <div class="jet-card bg-white rounded-lg shadow-lg overflow-hidden text-left transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="overflow-hidden h-56">
+                             <img src="https://images.unsplash.com/photo-1544091494-1175620a273b?q=80&w=2070&auto=format&fit=crop" alt="Embraer Praetor 600" class="jet-card-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-1">Embraer Praetor 600</h3>
+                            <p class="text-lg font-semibold sunlit-gold-text mb-2">$21,000,000</p>
+                            <p class="text-sm mb-4">Year: 2020 | TTAF: 800</p>
+                            <a href="details.html" class="inline-block w-full text-center px-6 py-2 rounded-md sunlit-gold-accent text-white hover:opacity-90 transition-opacity">View Details</a>
+                        </div>
+                    </div>
+                     <div class="jet-card bg-white rounded-lg shadow-lg overflow-hidden text-left transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="overflow-hidden h-56">
+                             <img src="https://images.unsplash.com/photo-1628543108343-95a324cf9659?q=80&w=1935&auto=format&fit=crop" alt="Gulfstream G500" class="jet-card-image w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-1">Gulfstream G500</h3>
+                            <p class="text-lg font-semibold sunlit-gold-text mb-2">$45,500,000</p>
+                            <p class="text-sm mb-4">Year: 2021 | TTAF: 750</p>
+                            <a href="details.html" class="inline-block w-full text-center px-6 py-2 rounded-md sunlit-gold-accent text-white hover:opacity-90 transition-opacity">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="silver-lining-bg pt-12 pb-8 mt-16">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-lg font-bold mb-3">AeroLux</h4>
+                    <p class="text-sm">Your journey begins here. Experience the ultimate in private aviation.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:sunlit-gold-text">Home</a></li>
+                        <li><a href="listings.html" class="hover:sunlit-gold-text">Aircraft</a></li>
+                        <li><a href="about.html" class="hover:sunlit-gold-text">About Us</a></li>
+                        <li><a href="contact.html" class="hover:sunlit-gold-text">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:sunlit-gold-text">Aircraft Sales</a></li>
+                        <li><a href="#" class="hover:sunlit-gold-text">Acquisitions</a></li>
+                        <li><a href="#" class="hover:sunlit-gold-text">Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-3">Connect With Us</h4>
+                    <div class="flex space-x-4">
+                        <!-- Social Icons would go here -->
+                        <a href="#" class="hover:sunlit-gold-text">Facebook</a>
+                        <a href="#" class="hover:sunlit-gold-text">Twitter</a>
+                        <a href="#" class="hover:sunlit-gold-text">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-500/30 text-center text-sm pt-6">
+                <p>&copy; 2024 AeroLux. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
